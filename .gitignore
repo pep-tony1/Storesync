@@ -1,0 +1,29 @@
+# Node modules
+node_modules/
+package-lock.json
+
+# Next.js build output
+.next/
+out/
+
+#Production build
+build/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Vercel deployment
+.vercel/
+
+#Optional: if using TypeScript
+*.tsbuildinfo
+
+# Optional:if using test tools
+coverage/
